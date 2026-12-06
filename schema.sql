@@ -1,3 +1,19 @@
+CREATE DATABASE IF NOT EXISTS rubik_shop;
+USE rubik_shop;
+
+DROP TABLE IF EXISTS products;
+CREATE TABLE products (
+    id int primary key auto_increment,
+    name varchar(100) not null,
+    category varchar(50) not null,
+    brand varchar(30) not null,
+    price int not null check (price > 0),
+    sku varchar(50) not null unique,
+    stock int not null default 0 check (stock >= 0),
+    created_at timestamp not null default current_timestamp,
+    updated_at timestamp not null default current_timestamp on update CURRENT_TIMESTAMP
+);
+
 INSERT INTO products (name, category, brand, price, sku, stock)
 VALUES ('Moyu RS3M 3x3 Magnetic', '3x3', 'Moyu', 250000, 'MOYU-RS3M-MAG', 9),
        ('Moyu RS3M 3x3 Non-Magnetic', '3x3', 'Moyu', 180000, 'MOYU-RS3M-NON', 15),

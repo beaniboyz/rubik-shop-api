@@ -17,9 +17,9 @@ CREATE TABLE products (
 INSERT INTO products (name, category, brand, price, sku, stock)
 VALUES ('Moyu RS3M 3x3 Magnetic', '3x3', 'Moyu', 250000, 'MOYU-RS3M-MAG', 9),
        ('Moyu RS3M 3x3 Non-Magnetic', '3x3', 'Moyu', 180000, 'MOYU-RS3M-NON', 15),
-       ('GAN V100 Maglev UV', '3x3', 'Gan', 920000, 'GAN-V100-UV', 7),
-       ('GAN V100 Maglev Frosted', '3x3', 'Gan', 855000, 'GAN-V100-FRO', 5),
-       ('GAN Megaminx Maglev UV', 'Megaminx', 'Gan', 1725000, 'GAN-MGM-UV', 13),
+       ('GAN V100 Maglev UV', '3x3', 'GAN', 920000, 'GAN-V100-UV', 7),
+       ('GAN V100 Maglev Frosted', '3x3', 'GAN', 855000, 'GAN-V100-FRO', 5),
+       ('GAN Megaminx Maglev UV', 'Megaminx', 'GAN', 1725000, 'GAN-MGM-UV', 13),
        ('QiYi Wingy Skewb Magnetic', 'Skewb', 'QiYi', 375000, 'QIYI-SKEWB-MAG', 1),
        ('YJ MGC 4x4 Stickerless Magnetic', '4x4', 'YongJun', 551000, 'YJ-MGC-4X4-MAG', 12),
        ('ShengShou Square-1 Magnetic', 'Square-1', 'ShengShou', 320000, 'SS-SQUARE1-MAG', 10),

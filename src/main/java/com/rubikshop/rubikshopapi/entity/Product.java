@@ -21,16 +21,14 @@ public class Product {
     @Column(nullable = false, length = 30)
     private String brand;
 
-    @Positive
     @Column(nullable = false)
     private Integer price;
 
     @Column(nullable = false, unique = true, length = 50)
     private String sku;
 
-    @Min(0)
     @Column(nullable = false)
-    private Integer stock = 0;
+    private Integer stock;
 
     @Column(insertable = false, updatable = false)
     private LocalDateTime createdAt;

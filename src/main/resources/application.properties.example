@@ -4,3 +4,4 @@ spring.datasource.username=bean
 spring.datasource.password=
 spring.jpa.hibernate.ddl-auto=validate
 spring.jpa.show-sql=true
+spring.jpa.open-in-view=false

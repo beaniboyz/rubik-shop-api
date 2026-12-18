@@ -26,7 +26,7 @@ public class ProductController {
     }
 
     @GetMapping("/{id}")
-    public Product getById(@PathVariable Integer id) {
-        return productService.getById(id);
+    public ProductResponse getById(@PathVariable Integer id) {
+        return ProductResponse.from(productService.getById(id));
     }
 }
